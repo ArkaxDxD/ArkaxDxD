@@ -1,5 +1,20 @@
-## Hi there 👋
+## ArkaxDxD
+¡Hola! Soy Ángel Jovany Martínez 👋
 
+Desarrollador de software enfocado en crear soluciones tecnológicas, automatizar procesos y desarrollar aplicaciones para resolver necesidades reales.
+
+Tecnologías
+- Python
+- PHP / Laravel
+- SQL
+- Tkinter / ttkbootstrap
+- Git / GitHub
+Áreas de experiencia
+- Desarrollo de aplicaciones de escritorio.
+- Sistemas CRUD y gestión de información.
+- Automatización de procesos.
+- Generación de reportes PDF.
+- Administración y soporte de infraestructura TI.
 <!--
 **ArkaxDxD/ArkaxDxD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
